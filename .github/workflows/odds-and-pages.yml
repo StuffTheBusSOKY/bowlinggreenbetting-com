@@ -1,0 +1,35 @@
+# Fetches odds hourly, then publishes ./site to GitHub Pages. No API key is ever exposed in the browser.
+name: Refresh odds and deploy Pages
+on:
+  schedule:
+    - cron: "17 * * * *"      # hourly (GitHub may delay scheduled runs a few minutes)
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Fetch odds
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}   # optional; only used when ODDS_SOURCE=oddsapi
+        run: node scripts/fetch-odds.mjs
+        # To use The Odds API instead of the free ESPN feed, also set ODDS_SOURCE: oddsapi and ODDS_BOOKMAKER: <bookmaker key>.
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: deployment
+        uses: actions/deploy-pages@v4

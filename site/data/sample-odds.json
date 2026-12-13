@@ -1,0 +1,32 @@
+{
+ "generatedAt": "2026-12-13T01:02:46.435Z",
+ "sample": true,
+ "events": [
+  {
+   "id": "s1",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-14T01:02:46.436Z",
+   "state": "pre",
+   "away": {
+    "name": "Sample Team A",
+    "short": "Sample A"
+   },
+   "home": {
+    "name": "Sample Team B",
+    "short": "Sample B"
+   },
+   "local": false,
+   "lines": {
+    "spreadHome": -3.5,
+    "spreadHomePrice": "-110",
+    "spreadAwayPrice": "-110",
+    "total": 44.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": "-170",
+    "mlAway": "+145"
+   }
+  }
+ ]
+}

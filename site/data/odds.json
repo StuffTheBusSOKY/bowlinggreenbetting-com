@@ -1,0 +1,2302 @@
+{
+ "generatedAt": "2026-12-13T01:15:44.105Z",
+ "sample": false,
+ "errors": [],
+ "events": [
+  {
+   "id": "401919025",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T00:00Z",
+   "state": "in",
+   "statusText": "15:12 - 2nd",
+   "away": {
+    "name": "UAB Blazers",
+    "short": "UAB",
+    "abbr": "UAB",
+    "rank": null,
+    "record": "6-5",
+    "score": "41"
+   },
+   "home": {
+    "name": "Western Kentucky Hilltoppers",
+    "short": "Western KY",
+    "abbr": "WKU",
+    "rank": null,
+    "record": "6-4",
+    "score": "51"
+   },
+   "venue": "E.A. Diddle Arena",
+   "local": true,
+   "lines": null
+  },
+  {
+   "id": "401910094",
+   "league": "nba",
+   "leagueLabel": "NBA",
+   "start": "2026-12-13T01:30Z",
+   "state": "pre",
+   "statusText": "12/12 - 8:30 PM EST",
+   "away": {
+    "name": "New York Knicks",
+    "short": "Knicks",
+    "abbr": "NY",
+    "rank": null,
+    "record": "13-11",
+    "score": "0"
+   },
+   "home": {
+    "name": "Miami Heat",
+    "short": "Heat",
+    "abbr": "MIA",
+    "rank": null,
+    "record": "15-8",
+    "score": "0"
+   },
+   "venue": "Kaseya Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -1.5,
+    "spreadHomePrice": "-114",
+    "spreadAwayPrice": "-106",
+    "total": 221.5,
+    "overPrice": "-105",
+    "underPrice": "-115",
+    "mlHome": "-125",
+    "mlAway": "+105"
+   }
+  },
+  {
+   "id": "401911476",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T02:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 9:00 PM EST",
+   "away": {
+    "name": "Southern Utah Thunderbirds",
+    "short": "Southern Utah",
+    "abbr": "SUU",
+    "rank": null,
+    "record": "3-9",
+    "score": "0"
+   },
+   "home": {
+    "name": "San José State Spartans",
+    "short": "San José St",
+    "abbr": "SJSU",
+    "rank": null,
+    "record": "6-4",
+    "score": "0"
+   },
+   "venue": "Provident Credit Union Event Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -13.5,
+    "spreadHomePrice": "-113",
+    "spreadAwayPrice": "-107",
+    "total": 149.5,
+    "overPrice": "-113",
+    "underPrice": "-107",
+    "mlHome": "-1040",
+    "mlAway": "+720"
+   }
+  },
+  {
+   "id": "401909766",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T02:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 9:00 PM EST",
+   "away": {
+    "name": "Central Arkansas Bears",
+    "short": "C Arkansas",
+    "abbr": "CARK",
+    "rank": null,
+    "record": "6-4",
+    "score": "0"
+   },
+   "home": {
+    "name": "Colorado Buffaloes",
+    "short": "Colorado",
+    "abbr": "COLO",
+    "rank": null,
+    "record": "5-4",
+    "score": "0"
+   },
+   "venue": "CU Events Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -11.5,
+    "spreadHomePrice": "-104",
+    "spreadAwayPrice": "-116",
+    "total": 148.5,
+    "overPrice": "-111",
+    "underPrice": "-109",
+    "mlHome": "-670",
+    "mlAway": "+500"
+   }
+  },
+  {
+   "id": "401910095",
+   "league": "nba",
+   "leagueLabel": "NBA",
+   "start": "2026-12-13T02:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 9:00 PM EST",
+   "away": {
+    "name": "Minnesota Timberwolves",
+    "short": "Timberwolves",
+    "abbr": "MIN",
+    "rank": null,
+    "record": "18-7",
+    "score": "0"
+   },
+   "home": {
+    "name": "Phoenix Suns",
+    "short": "Suns",
+    "abbr": "PHX",
+    "rank": null,
+    "record": "10-13",
+    "score": "0"
+   },
+   "venue": "Mortgage Matchup Center",
+   "local": false,
+   "lines": {
+    "spreadHome": 1.5,
+    "spreadHomePrice": "-109",
+    "spreadAwayPrice": "-111",
+    "total": 215.5,
+    "overPrice": "-113",
+    "underPrice": "-107",
+    "mlHome": "+105",
+    "mlAway": "-125"
+   }
+  },
+  {
+   "id": "401892919",
+   "league": "nhl",
+   "leagueLabel": "NHL",
+   "start": "2026-12-13T02:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 9:00 PM EST",
+   "away": {
+    "name": "Washington Capitals",
+    "short": "Capitals",
+    "abbr": "WSH",
+    "rank": null,
+    "record": "16-13-0",
+    "score": "0"
+   },
+   "home": {
+    "name": "Colorado Avalanche",
+    "short": "Avalanche",
+    "abbr": "COL",
+    "rank": null,
+    "record": "20-8-3",
+    "score": "0"
+   },
+   "venue": "Ball Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": -1.5,
+    "spreadHomePrice": "+170",
+    "spreadAwayPrice": "-205",
+    "total": 6.5,
+    "overPrice": "-130",
+    "underPrice": "+110",
+    "mlHome": "-142",
+    "mlAway": "+120"
+   }
+  },
+  {
+   "id": "401910096",
+   "league": "nba",
+   "leagueLabel": "NBA",
+   "start": "2026-12-13T02:30Z",
+   "state": "pre",
+   "statusText": "12/12 - 9:30 PM EST",
+   "away": {
+    "name": "Denver Nuggets",
+    "short": "Nuggets",
+    "abbr": "DEN",
+    "rank": null,
+    "record": "12-10",
+    "score": "0"
+   },
+   "home": {
+    "name": "Utah Jazz",
+    "short": "Jazz",
+    "abbr": "UTAH",
+    "rank": null,
+    "record": "7-18",
+    "score": "0"
+   },
+   "venue": "Delta Center",
+   "local": false,
+   "lines": {
+    "spreadHome": 5.5,
+    "spreadHomePrice": "-105",
+    "spreadAwayPrice": "-116",
+    "total": 236.5,
+    "overPrice": "-105",
+    "underPrice": "-115",
+    "mlHome": "+190",
+    "mlAway": "-229"
+   }
+  },
+  {
+   "id": "401925714",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T03:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 10:00 PM EST",
+   "away": {
+    "name": "Winthrop Eagles",
+    "short": "Winthrop",
+    "abbr": "WIN",
+    "rank": null,
+    "record": "3-8",
+    "score": "0"
+   },
+   "home": {
+    "name": "Utah State Aggies",
+    "short": "Utah State",
+    "abbr": "USU",
+    "rank": 25,
+    "record": "9-1",
+    "score": "0"
+   },
+   "venue": "Dee Glen Smith Spectrum",
+   "local": false,
+   "lines": {
+    "spreadHome": -33.5,
+    "spreadHomePrice": "-105",
+    "spreadAwayPrice": "-116",
+    "total": 173.5,
+    "overPrice": "-106",
+    "underPrice": "-114",
+    "mlHome": null,
+    "mlAway": "+5400"
+   }
+  },
+  {
+   "id": "401920301",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T03:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 10:00 PM EST",
+   "away": {
+    "name": "North Dakota Fighting Hawks",
+    "short": "North Dakota",
+    "abbr": "UND",
+    "rank": null,
+    "record": "7-5",
+    "score": "0"
+   },
+   "home": {
+    "name": "Cal State Northridge Matadors",
+    "short": "CSU Northridge",
+    "abbr": "CSUN",
+    "rank": null,
+    "record": "4-5",
+    "score": "0"
+   },
+   "venue": "Premier America Credit Union Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": -10.5,
+    "spreadHomePrice": "-109",
+    "spreadAwayPrice": "-111",
+    "total": 164.5,
+    "overPrice": "-115",
+    "underPrice": "-105",
+    "mlHome": "-563",
+    "mlAway": "+430"
+   }
+  },
+  {
+   "id": "401911462",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T03:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 10:00 PM EST",
+   "away": {
+    "name": "Sam Houston Bearkats",
+    "short": "Sam Houston",
+    "abbr": "SHSU",
+    "rank": null,
+    "record": "5-5",
+    "score": "0"
+   },
+   "home": {
+    "name": "Nevada Wolf Pack",
+    "short": "Nevada",
+    "abbr": "NEV",
+    "rank": null,
+    "record": "8-2",
+    "score": "0"
+   },
+   "venue": "Lawlor Events Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -14.5,
+    "spreadHomePrice": "-105",
+    "spreadAwayPrice": "-115",
+    "total": 152.5,
+    "overPrice": "-115",
+    "underPrice": "-105",
+    "mlHome": "-1280",
+    "mlAway": "+850"
+   }
+  },
+  {
+   "id": "401909498",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T03:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 10:00 PM EST",
+   "away": {
+    "name": "Gonzaga Bulldogs",
+    "short": "Gonzaga",
+    "abbr": "GONZ",
+    "rank": null,
+    "record": "7-3",
+    "score": "0"
+   },
+   "home": {
+    "name": "Creighton Bluejays",
+    "short": "Creighton",
+    "abbr": "CREI",
+    "rank": null,
+    "record": "7-3",
+    "score": "0"
+   },
+   "venue": "CHI Health Center Omaha",
+   "local": false,
+   "lines": {
+    "spreadHome": -1.5,
+    "spreadHomePrice": "-107",
+    "spreadAwayPrice": "-113",
+    "total": 160.5,
+    "overPrice": "-115",
+    "underPrice": "-105",
+    "mlHome": "-119",
+    "mlAway": "-101"
+   }
+  },
+  {
+   "id": "401910097",
+   "league": "nba",
+   "leagueLabel": "NBA",
+   "start": "2026-12-13T03:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 10:00 PM EST",
+   "away": {
+    "name": "Atlanta Hawks",
+    "short": "Hawks",
+    "abbr": "ATL",
+    "rank": null,
+    "record": "14-9",
+    "score": "0"
+   },
+   "home": {
+    "name": "Portland Trail Blazers",
+    "short": "Trail Blazers",
+    "abbr": "POR",
+    "rank": null,
+    "record": "15-9",
+    "score": "0"
+   },
+   "venue": "Moda Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -1.5,
+    "spreadHomePrice": "-108",
+    "spreadAwayPrice": "-112",
+    "total": 228.5,
+    "overPrice": "-106",
+    "underPrice": "-114",
+    "mlHome": "-117",
+    "mlAway": "-101"
+   }
+  },
+  {
+   "id": "401892920",
+   "league": "nhl",
+   "leagueLabel": "NHL",
+   "start": "2026-12-13T03:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 10:00 PM EST",
+   "away": {
+    "name": "Vancouver Canucks",
+    "short": "Canucks",
+    "abbr": "VAN",
+    "rank": null,
+    "record": "6-26-2",
+    "score": "0"
+   },
+   "home": {
+    "name": "Los Angeles Kings",
+    "short": "Kings",
+    "abbr": "LA",
+    "rank": null,
+    "record": "13-14-2",
+    "score": "0"
+   },
+   "venue": "crypto.com Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": -1.5,
+    "spreadHomePrice": "-105",
+    "spreadAwayPrice": "-115",
+    "total": 6.5,
+    "overPrice": "+102",
+    "underPrice": "-122",
+    "mlHome": "-258",
+    "mlAway": "+210"
+   }
+  },
+  {
+   "id": "401892921",
+   "league": "nhl",
+   "leagueLabel": "NHL",
+   "start": "2026-12-13T03:00Z",
+   "state": "pre",
+   "statusText": "12/12 - 10:00 PM EST",
+   "away": {
+    "name": "Nashville Predators",
+    "short": "Predators",
+    "abbr": "NSH",
+    "rank": null,
+    "record": "16-9-7",
+    "score": "0"
+   },
+   "home": {
+    "name": "Seattle Kraken",
+    "short": "Kraken",
+    "abbr": "SEA",
+    "rank": null,
+    "record": "14-13-3",
+    "score": "0"
+   },
+   "venue": "Climate Pledge Arena",
+   "local": true,
+   "lines": {
+    "spreadHome": 1.5,
+    "spreadHomePrice": "-166",
+    "spreadAwayPrice": "+140",
+    "total": 6.5,
+    "overPrice": "-112",
+    "underPrice": "-108",
+    "mlHome": "+150",
+    "mlAway": "-180"
+   }
+  },
+  {
+   "id": "401929007",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T04:59Z",
+   "state": "pre",
+   "statusText": "12/12 - 11:59 PM EST",
+   "away": {
+    "name": "SE Louisiana Lions",
+    "short": "SE Louisiana",
+    "abbr": "SELA",
+    "rank": null,
+    "record": "5-6",
+    "score": "0"
+   },
+   "home": {
+    "name": "Hawai'i Rainbow Warriors",
+    "short": "Hawai'i",
+    "abbr": "HAW",
+    "rank": null,
+    "record": "6-3",
+    "score": "0"
+   },
+   "venue": "Stan Sheriff Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -11.5,
+    "spreadHomePrice": "-114",
+    "spreadAwayPrice": "-106",
+    "total": 136.5,
+    "overPrice": "-108",
+    "underPrice": "-112",
+    "mlHome": "-700",
+    "mlAway": "+519"
+   }
+  },
+  {
+   "id": "401917570",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T04:59Z",
+   "state": "pre",
+   "statusText": "12/12 - 11:59 PM EST",
+   "away": {
+    "name": "Santa Clara Broncos",
+    "short": "Santa Clara",
+    "abbr": "SCU",
+    "rank": null,
+    "record": "8-3",
+    "score": "0"
+   },
+   "home": {
+    "name": "Murray State Racers",
+    "short": "Murray St",
+    "abbr": "MUR",
+    "rank": null,
+    "record": "10-1",
+    "score": "0"
+   },
+   "venue": "Lee's Family Forum",
+   "local": false,
+   "lines": {
+    "spreadHome": -4.5,
+    "spreadHomePrice": "-106",
+    "spreadAwayPrice": "-114",
+    "total": 167.5,
+    "overPrice": "-108",
+    "underPrice": "-111",
+    "mlHome": "-192",
+    "mlAway": "+158"
+   }
+  },
+  {
+   "id": "401920432",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T17:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 12:00 PM EST",
+   "away": {
+    "name": "Western Carolina Catamounts",
+    "short": "W Carolina",
+    "abbr": "WCU",
+    "rank": null,
+    "record": "6-5",
+    "score": "0"
+   },
+   "home": {
+    "name": "Virginia Cavaliers",
+    "short": "Virginia",
+    "abbr": "UVA",
+    "rank": 11,
+    "record": "10-1",
+    "score": "0"
+   },
+   "venue": "John Paul Jones Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": -28.5,
+    "spreadHomePrice": "-116",
+    "spreadAwayPrice": "-104",
+    "total": 149.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": null,
+    "mlAway": null
+   }
+  },
+  {
+   "id": "401873119",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "Kansas City Chiefs",
+    "short": "Chiefs",
+    "abbr": "KC",
+    "rank": null,
+    "record": "9-3",
+    "score": "0"
+   },
+   "home": {
+    "name": "Cincinnati Bengals",
+    "short": "Bengals",
+    "abbr": "CIN",
+    "rank": null,
+    "record": "8-4",
+    "score": "0"
+   },
+   "venue": "Paycor Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": 2.5,
+    "spreadHomePrice": "-103",
+    "spreadAwayPrice": "-117",
+    "total": 48.5,
+    "overPrice": "-111",
+    "underPrice": "-108",
+    "mlHome": "+117",
+    "mlAway": "-139"
+   }
+  },
+  {
+   "id": "401873110",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "Atlanta Falcons",
+    "short": "Falcons",
+    "abbr": "ATL",
+    "rank": null,
+    "record": "3-9",
+    "score": "0"
+   },
+   "home": {
+    "name": "Cleveland Browns",
+    "short": "Browns",
+    "abbr": "CLE",
+    "rank": null,
+    "record": "7-5",
+    "score": "0"
+   },
+   "venue": "Huntington Bank Field",
+   "local": false,
+   "lines": {
+    "spreadHome": -3,
+    "spreadHomePrice": "-119",
+    "spreadAwayPrice": "-101",
+    "total": 35.5,
+    "overPrice": "-113",
+    "underPrice": "-106",
+    "mlHome": "-172",
+    "mlAway": "+145"
+   }
+  },
+  {
+   "id": "401873117",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "Tennessee Titans",
+    "short": "Titans",
+    "abbr": "TEN",
+    "rank": null,
+    "record": "2-10",
+    "score": "0"
+   },
+   "home": {
+    "name": "Detroit Lions",
+    "short": "Lions",
+    "abbr": "DET",
+    "rank": null,
+    "record": "9-3",
+    "score": "0"
+   },
+   "venue": "Ford Field",
+   "local": true,
+   "lines": {
+    "spreadHome": -9.5,
+    "spreadHomePrice": "-109",
+    "spreadAwayPrice": "-110",
+    "total": 53.5,
+    "overPrice": "-114",
+    "underPrice": "-105",
+    "mlHome": "-577",
+    "mlAway": "+432"
+   }
+  },
+  {
+   "id": "401873111",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "Chicago Bears",
+    "short": "Bears",
+    "abbr": "CHI",
+    "rank": null,
+    "record": "10-2",
+    "score": "0"
+   },
+   "home": {
+    "name": "Miami Dolphins",
+    "short": "Dolphins",
+    "abbr": "MIA",
+    "rank": null,
+    "record": "1-11",
+    "score": "0"
+   },
+   "venue": "Hard Rock Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": 17.5,
+    "spreadHomePrice": "-118",
+    "spreadAwayPrice": "-102",
+    "total": 40.5,
+    "overPrice": "-110",
+    "underPrice": "-109",
+    "mlHome": "+1020",
+    "mlAway": "-2100"
+   }
+  },
+  {
+   "id": "401873112",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "Denver Broncos",
+    "short": "Broncos",
+    "abbr": "DEN",
+    "rank": null,
+    "record": "9-3",
+    "score": "0"
+   },
+   "home": {
+    "name": "New York Jets",
+    "short": "Jets",
+    "abbr": "NYJ",
+    "rank": null,
+    "record": "4-8",
+    "score": "0"
+   },
+   "venue": "MetLife Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": 3,
+    "spreadHomePrice": "-111",
+    "spreadAwayPrice": "-108",
+    "total": 43.5,
+    "overPrice": "+100",
+    "underPrice": "-119",
+    "mlHome": "+138",
+    "mlAway": "-164"
+   }
+  },
+  {
+   "id": "401873114",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "Indianapolis Colts",
+    "short": "Colts",
+    "abbr": "IND",
+    "rank": null,
+    "record": "3-9",
+    "score": "0"
+   },
+   "home": {
+    "name": "Philadelphia Eagles",
+    "short": "Eagles",
+    "abbr": "PHI",
+    "rank": null,
+    "record": "4-8",
+    "score": "0"
+   },
+   "venue": "Lincoln Financial Field",
+   "local": false,
+   "lines": {
+    "spreadHome": -3,
+    "spreadHomePrice": "-102",
+    "spreadAwayPrice": "-118",
+    "total": 42.5,
+    "overPrice": "-106",
+    "underPrice": "-113",
+    "mlHome": "-150",
+    "mlAway": "+127"
+   }
+  },
+  {
+   "id": "401873113",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "Houston Texans",
+    "short": "Texans",
+    "abbr": "HOU",
+    "rank": null,
+    "record": "5-7",
+    "score": "0"
+   },
+   "home": {
+    "name": "Washington Commanders",
+    "short": "Commanders",
+    "abbr": "WSH",
+    "rank": null,
+    "record": "5-6-1",
+    "score": "0"
+   },
+   "venue": "Northwest Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": 3,
+    "spreadHomePrice": "-107",
+    "spreadAwayPrice": "-112",
+    "total": 45.5,
+    "overPrice": "-104",
+    "underPrice": "-115",
+    "mlHome": "+131",
+    "mlAway": "-155"
+   }
+  },
+  {
+   "id": "401873115",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "New Orleans Saints",
+    "short": "Saints",
+    "abbr": "NO",
+    "rank": null,
+    "record": "3-9",
+    "score": "0"
+   },
+   "home": {
+    "name": "Carolina Panthers",
+    "short": "Panthers",
+    "abbr": "CAR",
+    "rank": null,
+    "record": "6-6",
+    "score": "0"
+   },
+   "venue": "Bank of America Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": -5.5,
+    "spreadHomePrice": "-108",
+    "spreadAwayPrice": "-111",
+    "total": 45.5,
+    "overPrice": "-109",
+    "underPrice": "-111",
+    "mlHome": "-255",
+    "mlAway": "+210"
+   }
+  },
+  {
+   "id": "401873116",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "Tampa Bay Buccaneers",
+    "short": "Buccaneers",
+    "abbr": "TB",
+    "rank": null,
+    "record": "4-8",
+    "score": "0"
+   },
+   "home": {
+    "name": "Baltimore Ravens",
+    "short": "Ravens",
+    "abbr": "BAL",
+    "rank": null,
+    "record": "4-8",
+    "score": "0"
+   },
+   "venue": "M&T Bank Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": -2.5,
+    "spreadHomePrice": "-113",
+    "spreadAwayPrice": "-107",
+    "total": 43.5,
+    "overPrice": "-107",
+    "underPrice": "-112",
+    "mlHome": "-136",
+    "mlAway": "+115"
+   }
+  },
+  {
+   "id": "401918983",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "East Carolina Pirates",
+    "short": "East Carolina",
+    "abbr": "ECU",
+    "rank": null,
+    "record": "5-6",
+    "score": "0"
+   },
+   "home": {
+    "name": "App State Mountaineers",
+    "short": "App State",
+    "abbr": "APP",
+    "rank": null,
+    "record": "7-4",
+    "score": "0"
+   },
+   "venue": "Holmes Convocation Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -6.5,
+    "spreadHomePrice": "-102",
+    "spreadAwayPrice": "-118",
+    "total": 138.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": null,
+    "mlAway": null
+   }
+  },
+  {
+   "id": "401892922",
+   "league": "nhl",
+   "leagueLabel": "NHL",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 1:00 PM EST",
+   "away": {
+    "name": "Boston Bruins",
+    "short": "Bruins",
+    "abbr": "BOS",
+    "rank": null,
+    "record": "18-12-1",
+    "score": "0"
+   },
+   "home": {
+    "name": "Carolina Hurricanes",
+    "short": "Hurricanes",
+    "abbr": "CAR",
+    "rank": null,
+    "record": "24-4-3",
+    "score": "0"
+   },
+   "venue": "Lenovo Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -1.5,
+    "spreadHomePrice": "-148",
+    "spreadAwayPrice": "+124",
+    "total": 6.5,
+    "overPrice": "+102",
+    "underPrice": "-122",
+    "mlHome": "-360",
+    "mlAway": "+285"
+   }
+  },
+  {
+   "id": "401921136",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T19:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 2:00 PM EST",
+   "away": {
+    "name": "USC Trojans",
+    "short": "USC",
+    "abbr": "USC",
+    "rank": 22,
+    "record": "10-1",
+    "score": "0"
+   },
+   "home": {
+    "name": "Texas Tech Red Raiders",
+    "short": "Texas Tech",
+    "abbr": "TTU",
+    "rank": 8,
+    "record": "8-1",
+    "score": "0"
+   },
+   "venue": "Ariat Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": -4.5,
+    "spreadHomePrice": "-110",
+    "spreadAwayPrice": "-110",
+    "total": 145.5,
+    "overPrice": "-108",
+    "underPrice": "-112",
+    "mlHome": "-192",
+    "mlAway": "+158"
+   }
+  },
+  {
+   "id": "401926832",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T19:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 2:00 PM EST",
+   "away": {
+    "name": "Monmouth Hawks",
+    "short": "Monmouth",
+    "abbr": "MONM",
+    "rank": null,
+    "record": "1-9",
+    "score": "0"
+   },
+   "home": {
+    "name": "Robert Morris Colonials",
+    "short": "Robert Morris",
+    "abbr": "RMU",
+    "rank": null,
+    "record": "2-9",
+    "score": "0"
+   },
+   "venue": "UPMC Events Center",
+   "local": false,
+   "lines": {
+    "spreadHome": 1.5,
+    "spreadHomePrice": "-112",
+    "spreadAwayPrice": "-108",
+    "total": 136.5,
+    "overPrice": "-108",
+    "underPrice": "-112",
+    "mlHome": null,
+    "mlAway": null
+   }
+  },
+  {
+   "id": "401917972",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T20:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 3:00 PM EST",
+   "away": {
+    "name": "Abilene Christian Wildcats",
+    "short": "Abilene Chrstn",
+    "abbr": "ACU",
+    "rank": null,
+    "record": "7-4",
+    "score": "0"
+   },
+   "home": {
+    "name": "Utah Utes",
+    "short": "Utah",
+    "abbr": "UTAH",
+    "rank": null,
+    "record": "4-5",
+    "score": "0"
+   },
+   "venue": "Jon M. Huntsman Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -12.5,
+    "spreadHomePrice": "-107",
+    "spreadAwayPrice": "-112",
+    "total": 139.5,
+    "overPrice": "-115",
+    "underPrice": "-105",
+    "mlHome": null,
+    "mlAway": null
+   }
+  },
+  {
+   "id": "401910098",
+   "league": "nba",
+   "leagueLabel": "NBA",
+   "start": "2026-12-13T20:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 3:00 PM EST",
+   "away": {
+    "name": "Boston Celtics",
+    "short": "Celtics",
+    "abbr": "BOS",
+    "rank": null,
+    "record": "16-8",
+    "score": "0"
+   },
+   "home": {
+    "name": "Brooklyn Nets",
+    "short": "Nets",
+    "abbr": "BKN",
+    "rank": null,
+    "record": "8-15",
+    "score": "0"
+   },
+   "venue": "Barclays Center",
+   "local": false,
+   "lines": {
+    "spreadHome": 8.5,
+    "spreadHomePrice": "-105",
+    "spreadAwayPrice": "-115",
+    "total": 211.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": "+293",
+    "mlAway": "-368"
+   }
+  },
+  {
+   "id": "401921705",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T20:30Z",
+   "state": "pre",
+   "statusText": "12/13 - 3:30 PM EST",
+   "away": {
+    "name": "LSU Tigers",
+    "short": "LSU",
+    "abbr": "LSU",
+    "rank": 14,
+    "record": "10-0",
+    "score": "0"
+   },
+   "home": {
+    "name": "Houston Cougars",
+    "short": "Houston",
+    "abbr": "HOU",
+    "rank": 1,
+    "record": "11-0",
+    "score": "0"
+   },
+   "venue": "Toyota Center (Houston)",
+   "local": false,
+   "lines": {
+    "spreadHome": -11.5,
+    "spreadHomePrice": "-113",
+    "spreadAwayPrice": "-107",
+    "total": 144.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": "-670",
+    "mlAway": "+498"
+   }
+  },
+  {
+   "id": "401910099",
+   "league": "nba",
+   "leagueLabel": "NBA",
+   "start": "2026-12-13T20:30Z",
+   "state": "pre",
+   "statusText": "12/13 - 3:30 PM EST",
+   "away": {
+    "name": "Toronto Raptors",
+    "short": "Raptors",
+    "abbr": "TOR",
+    "rank": null,
+    "record": "10-13",
+    "score": "0"
+   },
+   "home": {
+    "name": "Oklahoma City Thunder",
+    "short": "Thunder",
+    "abbr": "OKC",
+    "rank": null,
+    "record": "12-12",
+    "score": "0"
+   },
+   "venue": "Paycom Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -5.5,
+    "spreadHomePrice": "-105",
+    "spreadAwayPrice": "-115",
+    "total": 224.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": "-195",
+    "mlAway": "+163"
+   }
+  },
+  {
+   "id": "401917572",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T21:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 4:00 PM EST",
+   "away": {
+    "name": "Eastern Washington Eagles",
+    "short": "E Washington",
+    "abbr": "EWU",
+    "rank": null,
+    "record": "3-8",
+    "score": "0"
+   },
+   "home": {
+    "name": "Portland Pilots",
+    "short": "Portland",
+    "abbr": "PORT",
+    "rank": null,
+    "record": "6-5",
+    "score": "0"
+   },
+   "venue": "Chiles Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -4.5,
+    "spreadHomePrice": "-106",
+    "spreadAwayPrice": "-114",
+    "total": 155.5,
+    "overPrice": "-105",
+    "underPrice": "-115",
+    "mlHome": null,
+    "mlAway": null
+   }
+  },
+  {
+   "id": "401873118",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T21:05Z",
+   "state": "pre",
+   "statusText": "12/13 - 4:05 PM EST",
+   "away": {
+    "name": "Los Angeles Chargers",
+    "short": "Chargers",
+    "abbr": "LAC",
+    "rank": null,
+    "record": "1-11",
+    "score": "0"
+   },
+   "home": {
+    "name": "Las Vegas Raiders",
+    "short": "Raiders",
+    "abbr": "LV",
+    "rank": null,
+    "record": "5-7",
+    "score": "0"
+   },
+   "venue": "Allegiant Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": -3,
+    "spreadHomePrice": "-112",
+    "spreadAwayPrice": "-107",
+    "total": 43.5,
+    "overPrice": "-104",
+    "underPrice": "-115",
+    "mlHome": "-178",
+    "mlAway": "+150"
+   }
+  },
+  {
+   "id": "401873120",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T21:25Z",
+   "state": "pre",
+   "statusText": "12/13 - 4:25 PM EST",
+   "away": {
+    "name": "Los Angeles Rams",
+    "short": "Rams",
+    "abbr": "LAR",
+    "rank": null,
+    "record": "7-5",
+    "score": "0"
+   },
+   "home": {
+    "name": "San Francisco 49ers",
+    "short": "49ers",
+    "abbr": "SF",
+    "rank": null,
+    "record": "11-1",
+    "score": "0"
+   },
+   "venue": "Levi's Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": -5.5,
+    "spreadHomePrice": "-108",
+    "spreadAwayPrice": "-111",
+    "total": 46.5,
+    "overPrice": "-111",
+    "underPrice": "-108",
+    "mlHome": "-250",
+    "mlAway": "+206"
+   }
+  },
+  {
+   "id": "401873121",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-13T21:25Z",
+   "state": "pre",
+   "statusText": "12/13 - 4:25 PM EST",
+   "away": {
+    "name": "New York Giants",
+    "short": "Giants",
+    "abbr": "NYG",
+    "rank": null,
+    "record": "7-4-1",
+    "score": "0"
+   },
+   "home": {
+    "name": "Seattle Seahawks",
+    "short": "Seahawks",
+    "abbr": "SEA",
+    "rank": null,
+    "record": "7-5",
+    "score": "0"
+   },
+   "venue": "Lumen Field",
+   "local": false,
+   "lines": {
+    "spreadHome": -9.5,
+    "spreadHomePrice": "-106",
+    "spreadAwayPrice": "-113",
+    "total": 39.5,
+    "overPrice": "-118",
+    "underPrice": "-102",
+    "mlHome": "-466",
+    "mlAway": "+361"
+   }
+  },
+  {
+   "id": "401921421",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T21:30Z",
+   "state": "pre",
+   "statusText": "12/13 - 4:30 PM EST",
+   "away": {
+    "name": "Texas State Bobcats",
+    "short": "Texas St",
+    "abbr": "TXST",
+    "rank": null,
+    "record": "12-1",
+    "score": "0"
+   },
+   "home": {
+    "name": "North Texas Mean Green",
+    "short": "North Texas",
+    "abbr": "UNT",
+    "rank": null,
+    "record": "7-3",
+    "score": "0"
+   },
+   "venue": "Ariat Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": 1.5,
+    "spreadHomePrice": "-105",
+    "spreadAwayPrice": "-115",
+    "total": 134.5,
+    "overPrice": "-107",
+    "underPrice": "-113",
+    "mlHome": null,
+    "mlAway": null
+   }
+  },
+  {
+   "id": "401929360",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T22:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 5:00 PM EST",
+   "away": {
+    "name": "UT Arlington Mavericks",
+    "short": "UT Arlington",
+    "abbr": "UTA",
+    "rank": null,
+    "record": "6-4",
+    "score": "0"
+   },
+   "home": {
+    "name": "Arkansas Razorbacks",
+    "short": "Arkansas",
+    "abbr": "ARK",
+    "rank": null,
+    "record": "7-3",
+    "score": "0"
+   },
+   "venue": "Bud Walton Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": -23.5,
+    "spreadHomePrice": "-109",
+    "spreadAwayPrice": "-111",
+    "total": 156.5,
+    "overPrice": "-115",
+    "underPrice": "-105",
+    "mlHome": null,
+    "mlAway": null
+   }
+  },
+  {
+   "id": "401927376",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T22:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 5:00 PM EST",
+   "away": {
+    "name": "North Dakota State Bison",
+    "short": "N Dakota St",
+    "abbr": "NDSU",
+    "rank": null,
+    "record": "4-10",
+    "score": "0"
+   },
+   "home": {
+    "name": "Illinois State Redbirds",
+    "short": "Illinois St",
+    "abbr": "ILST",
+    "rank": null,
+    "record": "6-5",
+    "score": "0"
+   },
+   "venue": "CEFCU Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": -12.5,
+    "spreadHomePrice": "-110",
+    "spreadAwayPrice": "-110",
+    "total": 146.5,
+    "overPrice": "-111",
+    "underPrice": "-109",
+    "mlHome": null,
+    "mlAway": null
+   }
+  },
+  {
+   "id": "401920352",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T22:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 5:00 PM EST",
+   "away": {
+    "name": "Pepperdine Waves",
+    "short": "Pepperdine",
+    "abbr": "PEPP",
+    "rank": null,
+    "record": "8-4",
+    "score": "0"
+   },
+   "home": {
+    "name": "Sacramento State Hornets",
+    "short": "Sacramento St",
+    "abbr": "SAC",
+    "rank": null,
+    "record": "2-6",
+    "score": "0"
+   },
+   "venue": "Hornet Pavilion",
+   "local": false,
+   "lines": {
+    "spreadHome": 4.5,
+    "spreadHomePrice": "-105",
+    "spreadAwayPrice": "-115",
+    "total": 153.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": null,
+    "mlAway": null
+   }
+  },
+  {
+   "id": "401910100",
+   "league": "nba",
+   "leagueLabel": "NBA",
+   "start": "2026-12-13T22:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 5:00 PM EST",
+   "away": {
+    "name": "Detroit Pistons",
+    "short": "Pistons",
+    "abbr": "DET",
+    "rank": null,
+    "record": "15-8",
+    "score": "0"
+   },
+   "home": {
+    "name": "Indiana Pacers",
+    "short": "Pacers",
+    "abbr": "IND",
+    "rank": null,
+    "record": "9-15",
+    "score": "0"
+   },
+   "venue": "Gainbridge Fieldhouse",
+   "local": false,
+   "lines": {
+    "spreadHome": -1.5,
+    "spreadHomePrice": "-105",
+    "spreadAwayPrice": "-115",
+    "total": 219.5,
+    "overPrice": "-105",
+    "underPrice": "-115",
+    "mlHome": "-114",
+    "mlAway": "-104"
+   }
+  },
+  {
+   "id": "401920729",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-13T23:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 6:00 PM EST",
+   "away": {
+    "name": "Western Illinois Leathernecks",
+    "short": "W Illinois",
+    "abbr": "WIU",
+    "rank": null,
+    "record": "3-10",
+    "score": "0"
+   },
+   "home": {
+    "name": "Iowa Hawkeyes",
+    "short": "Iowa",
+    "abbr": "IOWA",
+    "rank": null,
+    "record": "6-4",
+    "score": "0"
+   },
+   "venue": "Carver-Hawkeye Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": -33.5,
+    "spreadHomePrice": "-108",
+    "spreadAwayPrice": "-112",
+    "total": 132.5,
+    "overPrice": "-104",
+    "underPrice": "-116",
+    "mlHome": null,
+    "mlAway": null
+   }
+  },
+  {
+   "id": "401910101",
+   "league": "nba",
+   "leagueLabel": "NBA",
+   "start": "2026-12-13T23:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 6:00 PM EST",
+   "away": {
+    "name": "Houston Rockets",
+    "short": "Rockets",
+    "abbr": "HOU",
+    "rank": null,
+    "record": "19-5",
+    "score": "0"
+   },
+   "home": {
+    "name": "Chicago Bulls",
+    "short": "Bulls",
+    "abbr": "CHI",
+    "rank": null,
+    "record": "9-14",
+    "score": "0"
+   },
+   "venue": "United Center",
+   "local": false,
+   "lines": {
+    "spreadHome": 11.5,
+    "spreadHomePrice": "-110",
+    "spreadAwayPrice": "-110",
+    "total": 224.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": "+365",
+    "mlAway": "-474"
+   }
+  },
+  {
+   "id": "401892923",
+   "league": "nhl",
+   "leagueLabel": "NHL",
+   "start": "2026-12-13T23:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 6:00 PM EST",
+   "away": {
+    "name": "Columbus Blue Jackets",
+    "short": "Blue Jackets",
+    "abbr": "CBJ",
+    "rank": null,
+    "record": "14-15-1",
+    "score": "0"
+   },
+   "home": {
+    "name": "New York Rangers",
+    "short": "Rangers",
+    "abbr": "NYR",
+    "rank": null,
+    "record": "16-14-2",
+    "score": "0"
+   },
+   "venue": "Madison Square Garden",
+   "local": false,
+   "lines": {
+    "spreadHome": -1.5,
+    "spreadHomePrice": "+170",
+    "spreadAwayPrice": "-205",
+    "total": 5.5,
+    "overPrice": "-135",
+    "underPrice": "+114",
+    "mlHome": "-142",
+    "mlAway": "+120"
+   }
+  },
+  {
+   "id": "401917571",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-14T00:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 7:00 PM EST",
+   "away": {
+    "name": "Loyola Marymount Lions",
+    "short": "LMU",
+    "abbr": "LMU",
+    "rank": null,
+    "record": "6-6",
+    "score": "0"
+   },
+   "home": {
+    "name": "McNeese Cowboys",
+    "short": "McNeese",
+    "abbr": "MCN",
+    "rank": null,
+    "record": "7-2",
+    "score": "0"
+   },
+   "venue": "Lee's Family Forum",
+   "local": false,
+   "lines": {
+    "spreadHome": -2.5,
+    "spreadHomePrice": "-110",
+    "spreadAwayPrice": "-110",
+    "total": 146.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": "-146",
+    "mlAway": "+120"
+   }
+  },
+  {
+   "id": "401910102",
+   "league": "nba",
+   "leagueLabel": "NBA",
+   "start": "2026-12-14T00:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 7:00 PM EST",
+   "away": {
+    "name": "LA Clippers",
+    "short": "Clippers",
+    "abbr": "LAC",
+    "rank": null,
+    "record": "5-18",
+    "score": "0"
+   },
+   "home": {
+    "name": "San Antonio Spurs",
+    "short": "Spurs",
+    "abbr": "SA",
+    "rank": null,
+    "record": "20-5",
+    "score": "0"
+   },
+   "venue": "Frost Bank Center",
+   "local": false,
+   "lines": {
+    "spreadHome": -7.5,
+    "spreadHomePrice": "-110",
+    "spreadAwayPrice": "-110",
+    "total": 221.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": "-235",
+    "mlAway": "+194"
+   }
+  },
+  {
+   "id": "401892924",
+   "league": "nhl",
+   "leagueLabel": "NHL",
+   "start": "2026-12-14T00:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 7:00 PM EST",
+   "away": {
+    "name": "Anaheim Ducks",
+    "short": "Ducks",
+    "abbr": "ANA",
+    "rank": null,
+    "record": "15-16-2",
+    "score": "0"
+   },
+   "home": {
+    "name": "Toronto Maple Leafs",
+    "short": "Maple Leafs",
+    "abbr": "TOR",
+    "rank": null,
+    "record": "11-16-5",
+    "score": "0"
+   },
+   "venue": "Scotiabank Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": -1.5,
+    "spreadHomePrice": "+180",
+    "spreadAwayPrice": "-218",
+    "total": 6.5,
+    "overPrice": "-130",
+    "underPrice": "+110",
+    "mlHome": "-130",
+    "mlAway": "+110"
+   }
+  },
+  {
+   "id": "401921890",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-14T01:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 8:00 PM EST",
+   "away": {
+    "name": "UCLA Bruins",
+    "short": "UCLA",
+    "abbr": "UCLA",
+    "rank": 12,
+    "record": "9-1",
+    "score": "0"
+   },
+   "home": {
+    "name": "Washington Huskies",
+    "short": "Washington",
+    "abbr": "WASH",
+    "rank": null,
+    "record": "7-4",
+    "score": "0"
+   },
+   "venue": "Alaska Airlines Arena",
+   "local": false,
+   "lines": {
+    "spreadHome": 8.5,
+    "spreadHomePrice": "-104",
+    "spreadAwayPrice": "-117",
+    "total": 145.5,
+    "overPrice": "-108",
+    "underPrice": "-112",
+    "mlHome": "+320",
+    "mlAway": "-406"
+   }
+  },
+  {
+   "id": "401892925",
+   "league": "nhl",
+   "leagueLabel": "NHL",
+   "start": "2026-12-14T01:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 8:00 PM EST",
+   "away": {
+    "name": "Tampa Bay Lightning",
+    "short": "Lightning",
+    "abbr": "TB",
+    "rank": null,
+    "record": "17-10-4",
+    "score": "0"
+   },
+   "home": {
+    "name": "St. Louis Blues",
+    "short": "Blues",
+    "abbr": "STL",
+    "rank": null,
+    "record": "17-12-3",
+    "score": "0"
+   },
+   "venue": "Enterprise Center",
+   "local": false,
+   "lines": {
+    "spreadHome": 1.5,
+    "spreadHomePrice": "-218",
+    "spreadAwayPrice": "+180",
+    "total": 6.5,
+    "overPrice": "+110",
+    "underPrice": "-130",
+    "mlHome": "+110",
+    "mlAway": "-130"
+   }
+  },
+  {
+   "id": "401873122",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-14T01:20Z",
+   "state": "pre",
+   "statusText": "12/13 - 8:20 PM EST",
+   "away": {
+    "name": "Buffalo Bills",
+    "short": "Bills",
+    "abbr": "BUF",
+    "rank": null,
+    "record": "10-2",
+    "score": "0"
+   },
+   "home": {
+    "name": "Green Bay Packers",
+    "short": "Packers",
+    "abbr": "GB",
+    "rank": null,
+    "record": "7-5",
+    "score": "0"
+   },
+   "venue": "Lambeau Field",
+   "local": false,
+   "lines": {
+    "spreadHome": 2.5,
+    "spreadHomePrice": "-105",
+    "spreadAwayPrice": "-114",
+    "total": 50.5,
+    "overPrice": "-113",
+    "underPrice": "-106",
+    "mlHome": "+122",
+    "mlAway": "-145"
+   }
+  },
+  {
+   "id": "401910103",
+   "league": "nba",
+   "leagueLabel": "NBA",
+   "start": "2026-12-14T02:00Z",
+   "state": "pre",
+   "statusText": "12/13 - 9:00 PM EST",
+   "away": {
+    "name": "New Orleans Pelicans",
+    "short": "Pelicans",
+    "abbr": "NO",
+    "rank": null,
+    "record": "7-18",
+    "score": "0"
+   },
+   "home": {
+    "name": "Sacramento Kings",
+    "short": "Kings",
+    "abbr": "SAC",
+    "rank": null,
+    "record": "3-20",
+    "score": "0"
+   },
+   "venue": "Golden 1 Center",
+   "local": false,
+   "lines": {
+    "spreadHome": 4.5,
+    "spreadHomePrice": "-110",
+    "spreadAwayPrice": "-110",
+    "total": 229.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": "+149",
+    "mlAway": "-178"
+   }
+  },
+  {
+   "id": "401873123",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-15T01:15Z",
+   "state": "pre",
+   "statusText": "12/14 - 8:15 PM EST",
+   "away": {
+    "name": "Pittsburgh Steelers",
+    "short": "Steelers",
+    "abbr": "PIT",
+    "rank": null,
+    "record": "8-4",
+    "score": "0"
+   },
+   "home": {
+    "name": "Jacksonville Jaguars",
+    "short": "Jaguars",
+    "abbr": "JAX",
+    "rank": null,
+    "record": "8-4",
+    "score": "0"
+   },
+   "venue": "EverBank Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": -6.5,
+    "spreadHomePrice": "-112",
+    "spreadAwayPrice": "-107",
+    "total": 37.5,
+    "overPrice": "-106",
+    "underPrice": "-113",
+    "mlHome": "-305",
+    "mlAway": "+248"
+   }
+  },
+  {
+   "id": "401874403",
+   "league": "ncaaf",
+   "leagueLabel": "College Football",
+   "start": "2026-12-15T22:30Z",
+   "state": "pre",
+   "statusText": "12/15 - 5:30 PM EST",
+   "away": {
+    "name": "Kennesaw State Owls",
+    "short": "Kennesaw St",
+    "abbr": "KENN",
+    "rank": null,
+    "record": "6-6",
+    "score": "0"
+   },
+   "home": {
+    "name": "Tulsa Golden Hurricane",
+    "short": "Tulsa",
+    "abbr": "TLSA",
+    "rank": null,
+    "record": "7-5",
+    "score": "0"
+   },
+   "venue": "Cramton Bowl",
+   "local": false,
+   "lines": {
+    "spreadHome": -6.5,
+    "spreadHomePrice": "-112",
+    "spreadAwayPrice": "-108",
+    "total": 53.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": "-250",
+    "mlAway": "+205"
+   }
+  },
+  {
+   "id": "401892938",
+   "league": "nhl",
+   "leagueLabel": "NHL",
+   "start": "2026-12-16T01:00Z",
+   "state": "pre",
+   "statusText": "12/15 - 8:00 PM EST",
+   "away": {
+    "name": "Seattle Kraken",
+    "short": "Kraken",
+    "abbr": "SEA",
+    "rank": null,
+    "record": "14-13-3",
+    "score": "0"
+   },
+   "home": {
+    "name": "Nashville Predators",
+    "short": "Predators",
+    "abbr": "NSH",
+    "rank": null,
+    "record": "16-9-7",
+    "score": "0"
+   },
+   "venue": "Bridgestone Arena",
+   "local": true,
+   "lines": null
+  },
+  {
+   "id": "401874404",
+   "league": "ncaaf",
+   "leagueLabel": "College Football",
+   "start": "2026-12-16T02:00Z",
+   "state": "pre",
+   "statusText": "12/15 - 9:00 PM EST",
+   "away": {
+    "name": "Buffalo Bulls",
+    "short": "Buffalo",
+    "abbr": "BUFF",
+    "rank": null,
+    "record": "9-4",
+    "score": "0"
+   },
+   "home": {
+    "name": "North Texas Mean Green",
+    "short": "North Texas",
+    "abbr": "UNT",
+    "rank": null,
+    "record": "8-5",
+    "score": "0"
+   },
+   "venue": "Ford Center At The Star",
+   "local": false,
+   "lines": {
+    "spreadHome": -11.5,
+    "spreadHomePrice": "-115",
+    "spreadAwayPrice": "-105",
+    "total": 57.5,
+    "overPrice": "-118",
+    "underPrice": "-102",
+    "mlHome": "-440",
+    "mlAway": "+340"
+   }
+  },
+  {
+   "id": "401932016",
+   "league": "ncaaf",
+   "leagueLabel": "College Football",
+   "start": "2026-12-17T00:30Z",
+   "state": "pre",
+   "statusText": "12/16 - 7:30 PM EST",
+   "away": {
+    "name": "South Alabama Jaguars",
+    "short": "South Alabama",
+    "abbr": "USA",
+    "rank": null,
+    "record": "7-5",
+    "score": "0"
+   },
+   "home": {
+    "name": "Fresno State Bulldogs",
+    "short": "Fresno St",
+    "abbr": "FRES",
+    "rank": null,
+    "record": "6-6",
+    "score": "0"
+   },
+   "venue": "Hiram Bithorn Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": -4,
+    "spreadHomePrice": "-110",
+    "spreadAwayPrice": "-110",
+    "total": 55.5,
+    "overPrice": "-112",
+    "underPrice": "-108",
+    "mlHome": "-180",
+    "mlAway": "+150"
+   }
+  },
+  {
+   "id": "401920713",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-17T00:30Z",
+   "state": "pre",
+   "statusText": "12/16 - 7:30 PM EST",
+   "away": {
+    "name": "Lipscomb Bisons",
+    "short": "Lipscomb",
+    "abbr": "LIP",
+    "rank": null,
+    "record": "5-7",
+    "score": "0"
+   },
+   "home": {
+    "name": "Western Kentucky Hilltoppers",
+    "short": "Western KY",
+    "abbr": "WKU",
+    "rank": null,
+    "record": "6-4",
+    "score": "0"
+   },
+   "venue": "E.A. Diddle Arena",
+   "local": true,
+   "lines": null
+  },
+  {
+   "id": "401918953",
+   "league": "ncaab",
+   "leagueLabel": "College Hoops",
+   "start": "2026-12-17T02:00Z",
+   "state": "pre",
+   "statusText": "12/16 - 9:00 PM EST",
+   "away": {
+    "name": "Long Island University Sharks",
+    "short": "Long Island",
+    "abbr": "LIU",
+    "rank": null,
+    "record": "2-10",
+    "score": "0"
+   },
+   "home": {
+    "name": "Louisville Cardinals",
+    "short": "Louisville",
+    "abbr": "LOU",
+    "rank": 18,
+    "record": "7-4",
+    "score": "0"
+   },
+   "venue": "KFC Yum! Center",
+   "local": true,
+   "lines": null
+  },
+  {
+   "id": "401873124",
+   "league": "nfl",
+   "leagueLabel": "NFL",
+   "start": "2026-12-18T01:15Z",
+   "state": "pre",
+   "statusText": "12/17 - 8:15 PM EST",
+   "away": {
+    "name": "San Francisco 49ers",
+    "short": "49ers",
+    "abbr": "SF",
+    "rank": null,
+    "record": "11-1",
+    "score": "0"
+   },
+   "home": {
+    "name": "Los Angeles Chargers",
+    "short": "Chargers",
+    "abbr": "LAC",
+    "rank": null,
+    "record": "1-11",
+    "score": "0"
+   },
+   "venue": "SoFi Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": 13.5,
+    "spreadHomePrice": "-110",
+    "spreadAwayPrice": "-109",
+    "total": 46.5,
+    "overPrice": "-115",
+    "underPrice": "-104",
+    "mlHome": "+690",
+    "mlAway": "-1060"
+   }
+  },
+  {
+   "id": "401874405",
+   "league": "ncaaf",
+   "leagueLabel": "College Football",
+   "start": "2026-12-18T16:00Z",
+   "state": "pre",
+   "statusText": "12/18 - 11:00 AM EST",
+   "away": {
+    "name": "UConn Huskies",
+    "short": "UConn",
+    "abbr": "CONN",
+    "rank": null,
+    "record": "7-5",
+    "score": "0"
+   },
+   "home": {
+    "name": "Florida Atlantic Owls",
+    "short": "FAU",
+    "abbr": "FAU",
+    "rank": null,
+    "record": "8-4",
+    "score": "0"
+   },
+   "venue": "Flagler Credit Union Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": 3,
+    "spreadHomePrice": "-118",
+    "spreadAwayPrice": "-102",
+    "total": 65.5,
+    "overPrice": "-108",
+    "underPrice": "-112",
+    "mlHome": "+124",
+    "mlAway": "-148"
+   }
+  },
+  {
+   "id": "401874406",
+   "league": "ncaaf",
+   "leagueLabel": "College Football",
+   "start": "2026-12-18T19:30Z",
+   "state": "pre",
+   "statusText": "12/18 - 2:30 PM EST",
+   "away": {
+    "name": "Cincinnati Bearcats",
+    "short": "Cincinnati",
+    "abbr": "CIN",
+    "rank": null,
+    "record": "6-6",
+    "score": "0"
+   },
+   "home": {
+    "name": "Alabama Crimson Tide",
+    "short": "Alabama",
+    "abbr": "ALA",
+    "rank": 13,
+    "record": "9-3",
+    "score": "0"
+   },
+   "venue": "Raymond James Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": -13.5,
+    "spreadHomePrice": "-115",
+    "spreadAwayPrice": "-105",
+    "total": 54.5,
+    "overPrice": "-110",
+    "underPrice": "-110",
+    "mlHome": "-550",
+    "mlAway": "+410"
+   }
+  },
+  {
+   "id": "401892955",
+   "league": "nhl",
+   "leagueLabel": "NHL",
+   "start": "2026-12-19T00:00Z",
+   "state": "pre",
+   "statusText": "12/18 - 7:00 PM EST",
+   "away": {
+    "name": "Nashville Predators",
+    "short": "Predators",
+    "abbr": "NSH",
+    "rank": null,
+    "record": "16-9-7",
+    "score": "0"
+   },
+   "home": {
+    "name": "New York Rangers",
+    "short": "Rangers",
+    "abbr": "NYR",
+    "rank": null,
+    "record": "16-14-2",
+    "score": "0"
+   },
+   "venue": "Madison Square Garden",
+   "local": true,
+   "lines": null
+  },
+  {
+   "id": "401874295",
+   "league": "ncaaf",
+   "leagueLabel": "College Football",
+   "start": "2026-12-19T01:00Z",
+   "state": "pre",
+   "statusText": "12/18 - 8:00 PM EST",
+   "away": {
+    "name": "Indiana Hoosiers",
+    "short": "Indiana",
+    "abbr": "IU",
+    "rank": 9,
+    "record": "11-2",
+    "score": "0"
+   },
+   "home": {
+    "name": "BYU Cougars",
+    "short": "BYU",
+    "abbr": "BYU",
+    "rank": 8,
+    "record": "10-2",
+    "score": "0"
+   },
+   "venue": "LaVell Edwards Stadium",
+   "local": false,
+   "lines": {
+    "spreadHome": -1.5,
+    "spreadHomePrice": "-115",
+    "spreadAwayPrice": "-105",
+    "total": 43.5,
+    "overPrice": "-118",
+    "underPrice": "-102",
+    "mlHome": "-125",
+    "mlAway": "+105"
+   }
+  }
+ ]
+}
