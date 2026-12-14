@@ -33,3 +33,19 @@ jobs:
         with: { path: site }
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # deploy-pages sometimes reports "No artifacts named github-pages were found" even though the upload
+      # succeeded (GitHub-side hiccup, seen Dec 14, 2026). Retry a couple of times before failing the run.
+      - name: Retry Pages deploy (1)
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: deployment_retry1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Retry Pages deploy (2)
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry1.outcome == 'failure'
+        run: sleep 60
+      - id: deployment_retry2
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
