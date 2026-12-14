@@ -59,6 +59,16 @@ section{padding:44px 0}
 .ghead{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.78rem;color:var(--mut);margin-bottom:6px}
 .badge{font:600 .68rem var(--head);letter-spacing:.14em;text-transform:uppercase;background:var(--blue);color:#04121c;padding:2px 7px;border-radius:4px}
 .badge.live{background:#ff3d3d;color:#fff}
+.badge.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#fff;margin-right:5px;vertical-align:1px;animation:bgbpulse 1.6s ease-in-out infinite}
+@keyframes bgbpulse{0%,100%{opacity:1}50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.badge.live::before{animation:none}}
+.badge.final{background:#3a3a4a;color:#f3f5f9}
+.game.islive{border-color:rgba(255,61,61,.55)}
+.team.withscore{display:flex;align-items:baseline;gap:8px}
+.team .tname{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.team .score{margin-left:auto;flex:0 0 auto;font:700 1.05rem var(--head);font-variant-numeric:tabular-nums;color:#fff;padding-right:4px}
+.live-note{color:var(--mut);font-size:.8rem;margin:-6px 0 10px}
+.live-note .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff3d3d;margin-right:6px;vertical-align:1px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 62px 62px 56px;gap:4px 6px;align-items:center}
 .grid .h{font:600 .66rem var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);text-align:center}
 .team{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
